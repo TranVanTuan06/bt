@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container div {
+    width: 100%;
+}
+
+.container img {
+    width: 100%;
+    height: auto;
+}
+
+@media (min-width: 772px) {
+    .container {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .container div {
+        width: 45vw;
+        box-sizing: border-box;
+    }
+
+    .container img {
+        max-height: 30vh;
+        object-fit: cover;
+        width: 100%;
+    }
+}
+
+@media (min-width: 998px) {
+    .container div {
+        width: 30vw;
+    }
+}
